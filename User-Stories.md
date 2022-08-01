@@ -22,7 +22,7 @@
 * The creator of a tournament or an admin of the team will be able to update the tournament details.
 * Users will be able to see tournaments posted by all teams.
 
-$$ Making posts
+## Making posts
 * Users on a team will be able to make team posts, public or private.
 * Public posts will be seen by everybody on the main forums page.
 * Private posts will only be seen by everybody on the team.
